@@ -1,0 +1,53 @@
+
+/* MERIDIAN SOUTH ECONOMICS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1424;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #101e33;
+    padding: 25px 8%;
+    border-bottom: 1px solid #263b58;
+}
+
+header h1 {
+    font-size: 28px;
+    color: #ffffff;
+}
+
+header p {
+    color: #8da9c9;
+}
+
+main {
+    padding: 70px 8%;
+}
+
+h2 {
+    color: #63a5ff;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #c3cedd;
+    margin-bottom: 25px;
+}
+
+ul {
+    margin-left: 25px;
+    color: #c3cedd;
+}
+
+li {
+    margin-bottom: 10px;
+}
