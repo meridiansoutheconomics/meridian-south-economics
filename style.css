@@ -51,3 +51,19 @@ ul {
 li {
     margin-bottom: 10px;
 }
+nav {
+    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: #c3cedd;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #63a5ff;
+}
