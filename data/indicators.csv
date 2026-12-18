@@ -1,5 +1,18 @@
 
 country_code,country,indicator_code,indicator_name,period,frequency,value,unit,source,source_url,last_updated
-
-ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth,2024,Annual,0.5,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
-ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth,2025,Annual,1.1,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2010,Annual,3.03973288197335,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2011,Annual,3.1685562788891,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2012,Annual,2.39623238439879,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2013,Annual,2.48546800896476,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2014,Annual,1.41382645123494,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2015,Annual,1.32186223710006,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2016,Annual,0.664552307856894,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2017,Annual,1.15794695114657,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2018,Annual,1.55678384652369,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2019,Annual,0.061312607212713,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2020,Annual,-6.7830121041023,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2021,Annual,4.53309144790678,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2022,Annual,2.1948631424499,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2023,Annual,0.60403685180637,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2024,Annual,0.458708965372992,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),2025,Annual,0.946095015397759,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
