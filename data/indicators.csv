@@ -1,2 +1,5 @@
 
 country_code,country,indicator_code,indicator_name,period,frequency,value,unit,source,source_url,last_updated
+
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth,2024,Annual,0.5,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
+ZAF,South Africa,GDP_REAL_GROWTH_YOY,Real GDP Growth,2025,Annual,1.1,Percentage,Statistics South Africa,https://www.statssa.gov.za/publications/P0441/,2026-12-18
