@@ -1,6 +1,6 @@
 
 indicator_code,indicator_name,research_category,definition,measurement_unit,frequency,seasonal_adjustment,methodology,preferred_source
 
-GDP_REAL_GROWTH_YOY,Real GDP Growth,National Accounts,Annual percentage change in inflation-adjusted gross domestic product,Percentage,Quarterly or annual,Record source adjustment status,Percentage change in real GDP compared with the same period in the previous year,National statistical offices
+GDP_REAL_GROWTH_YOY,Real GDP Growth (Year-on-Year),National Accounts,Percentage change in inflation-adjusted GDP compared with the corresponding period in the previous year,Percentage,Quarterly or annual,Record whether seasonally adjusted or not seasonally adjusted,Calculate as ((real GDP in current period / real GDP in corresponding previous-year period) - 1) * 100,National statistical offices; IMF; UN Statistics Division
 CPI_INFLATION_YOY,Consumer Price Inflation,Inflation & Prices,Annual percentage change in the consumer price index,Percentage,Monthly,Record source adjustment status,Percentage change in CPI compared with the same month in the previous year,National statistical offices
 UNEMPLOYMENT_RATE,Unemployment Rate,Labour Economics,Percentage of the labour force that is unemployed and actively seeking employment,Percentage,Monthly or quarterly,Record source adjustment status,Unemployment rate calculated using the relevant national labour force survey methodology,National statistical offices
