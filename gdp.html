@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -13,9 +14,7 @@
 <body>
 
     <header>
-
         <h1>Gross Domestic Product (GDP)</h1>
-
         <p>Explore the size, growth and performance of national economies.</p>
 
         <nav>
@@ -23,46 +22,73 @@
             <a href="national-accounts.html">National Accounts</a>
             <a href="gdp.html">GDP</a>
         </nav>
-
     </header>
 
     <main>
 
+        <section class="country-selection">
+            <h2>Select an Economy</h2>
+            <p>Choose a country to explore its GDP indicators.</p>
+
+            <select id="gdp-country">
+                <option value="">Select a country</option>
+                <option value="ZAF">South Africa</option>
+                <option value="IND">India</option>
+                <option value="IDN">Indonesia</option>
+                <option value="BRA">Brazil</option>
+                <option value="CHN">China</option>
+                <option value="TWN">Taiwan</option>
+                <option value="KOR">South Korea</option>
+                <option value="RUS">Russia</option>
+                <option value="TUR">Turkey</option>
+                <option value="MEX">Mexico</option>
+                <option value="SAU">Saudi Arabia</option>
+                <option value="THA">Thailand</option>
+                <option value="ARE">United Arab Emirates</option>
+                <option value="VNM">Vietnam</option>
+                <option value="GBR">United Kingdom</option>
+                <option value="DEU">Germany</option>
+                <option value="FRA">France</option>
+                <option value="ITA">Italy</option>
+                <option value="ESP">Spain</option>
+                <option value="POL">Poland</option>
+                <option value="ROU">Romania</option>
+                <option value="NLD">Netherlands</option>
+                <option value="AUS">Australia</option>
+            </select>
+        </section>
+
         <section>
-
             <h2>GDP Indicators</h2>
-
             <p>Select an indicator to explore its historical data.</p>
 
             <div class="data-grid">
 
                 <a href="gdp-current-prices.html" class="data-card">
-    <h3>GDP (Current Prices)</h3>
-    <p>GDP measured at current market prices.</p>
-</a>
+                    <h3>GDP (Current Prices)</h3>
+                    <p>GDP measured at current market prices.</p>
+                </a>
 
-             <a href="real-gdp.html" class="data-card">
-    <h3>Real GDP</h3>
-    <p>Gross Domestic Product measured at constant prices, adjusted for inflation.</p>
-</a>
-
-   
+                <a href="real-gdp.html" class="data-card">
+                    <h3>Real GDP</h3>
+                    <p>GDP measured at constant prices, adjusted for inflation.</p>
+                </a>
 
                 <a href="gdp-growth.html" class="data-card">
-    <h3>GDP Growth</h3>
-    <p>Percentage change in nominal GDP.</p>
-</a>
+                    <h3>GDP Growth</h3>
+                    <p>Percentage change in nominal GDP.</p>
+                </a>
 
                 <a href="real-gdp-growth.html" class="data-card">
-    <h3>Real GDP Growth</h3>
-    <p>Percentage change in inflation-adjusted GDP.</p>
-</a>
+                    <h3>Real GDP Growth</h3>
+                    <p>Percentage change in inflation-adjusted GDP.</p>
+                </a>
 
-            
-
+            </div>
         </section>
 
     </main>
 
 </body>
 </html>
+
