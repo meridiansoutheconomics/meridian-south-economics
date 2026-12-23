@@ -104,3 +104,98 @@ section {
         grid-template-columns: 1fr;
     }
 }
+
+/* GDP DATA TABLES */
+
+.data-section {
+    background-color: #101e33;
+    border: 1px solid #263b58;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 30px;
+    margin-bottom: 35px;
+}
+
+.data-section h3 {
+    color: #63a5ff;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #263b58;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    background-color: #14243a;
+}
+
+thead {
+    background-color: #1c3452;
+}
+
+th {
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+    padding: 16px 20px;
+    border-bottom: 2px solid #385779;
+    white-space: nowrap;
+}
+
+td {
+    color: #c3cedd;
+    padding: 14px 20px;
+    border-bottom: 1px solid #263b58;
+    white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #192c45;
+}
+
+tbody tr:hover {
+    background-color: #203b5c;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* GDP COUNTRY SELECTOR */
+
+.country-selection {
+    background-color: #101e33;
+    border: 1px solid #263b58;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 45px;
+}
+
+#gdp-country {
+    width: 100%;
+    max-width: 400px;
+    padding: 14px;
+    background-color: #14243a;
+    color: #ffffff;
+    border: 1px solid #385779;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+@media (max-width: 700px) {
+    .data-section {
+        padding: 15px;
+    }
+
+    th, td {
+        padding: 12px;
+    }
+}
+
