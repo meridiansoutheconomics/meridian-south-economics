@@ -31,7 +31,6 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     const countrySelect = document.getElementById("gdp-country");
-    const output = document.getElementById("gdp-current-prices-output");
 
     const urlCountry = new URLSearchParams(window.location.search)
         .get("country");
@@ -83,8 +82,28 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // Continue only on the GDP Current Prices page
-    if (!output) return;
+    // Identify the indicator page currently being viewed
+    const indicatorPages = [
+        {
+            outputId: "gdp-current-prices-output",
+            indicatorCode: "GDP_CURRENT_PRICES",
+            indicatorName: "GDP (Current Prices)"
+        },
+        {
+            outputId: "real-gdp-output",
+            indicatorCode: "GDP_REAL",
+            indicatorName: "Real GDP"
+        }
+    ];
+
+    const activePage = indicatorPages.find(page =>
+        document.getElementById(page.outputId)
+    );
+
+    // Stop if this is not an individual indicator page
+    if (!activePage) return;
+
+    const output = document.getElementById(activePage.outputId);
 
     if (!selectedCountry || !countryNames[selectedCountry]) {
         output.innerHTML =
@@ -94,7 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const countryName = countryNames[selectedCountry];
 
-    // Load economic observations
+    // Load the economic data
     fetch("data/indicators.csv")
         .then(response => {
 
@@ -106,7 +125,7 @@ document.addEventListener("DOMContentLoaded", () => {
         })
         .then(csv => {
 
-            // Read CSV while preserving quoted fields
+            // Parse CSV and preserve quoted fields
             function parseCSV(text) {
 
                 const rows = [];
@@ -176,41 +195,42 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const records = parseCSV(csv);
 
-            // Filter by selected country and GDP Current Prices
-            const gdpData = records.filter(record =>
-                record.indicator_code === "GDP_CURRENT_PRICES" &&
+            // Filter by country AND selected indicator
+            const indicatorData = records.filter(record =>
+                record.indicator_code === activePage.indicatorCode &&
                 record.country_code === selectedCountry
             );
 
-            // Available frequency choices
             const frequencies = ["Monthly", "Quarterly", "Annual"];
 
-            // Prefer quarterly data when available; otherwise use
-            // the next available frequency.
+            // Choose the first available frequency
             const defaultFrequency =
                 ["Quarterly", "Annual", "Monthly"].find(frequency =>
-                    gdpData.some(record =>
+                    indicatorData.some(record =>
                         record.frequency.toLowerCase() ===
                         frequency.toLowerCase()
                     )
                 ) || "Quarterly";
 
-            // Count observations for each frequency
+            // Count records by frequency
             function frequencyCount(frequency) {
 
-                return gdpData.filter(record =>
+                return indicatorData.filter(record =>
                     record.frequency.toLowerCase() ===
                     frequency.toLowerCase()
                 ).length;
             }
 
-            // Build the country heading and frequency dropdown
+            // Build the indicator heading and frequency selector
             let html = `
                 <div class="data-section">
+
                     <h3>${escapeHTML(countryName)}</h3>
 
+                    <p>${escapeHTML(activePage.indicatorName)}</p>
+
                     <label for="gdp-frequency">
-                        Select GDP Data Frequency
+                        Select Data Frequency
                     </label>
 
                     <select id="gdp-frequency">
@@ -235,6 +255,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     </select>
 
                     <div id="gdp-frequency-output"></div>
+
                 </div>
             `;
 
@@ -251,7 +272,7 @@ document.addEventListener("DOMContentLoaded", () => {
             // Display only the selected frequency
             function displayFrequency(frequency) {
 
-                const observations = gdpData
+                const observations = indicatorData
                     .filter(record =>
                         record.frequency.toLowerCase() ===
                         frequency.toLowerCase()
@@ -265,8 +286,8 @@ document.addEventListener("DOMContentLoaded", () => {
                     frequencyOutput.innerHTML = `
                         <p>
                             No ${escapeHTML(frequency.toLowerCase())}
-                            GDP observations are currently available
-                            in our database for
+                            ${escapeHTML(activePage.indicatorName)}
+                            observations are currently available for
                             ${escapeHTML(countryName)}.
                         </p>
                     `;
@@ -275,10 +296,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
 
                 let tableHTML = `
-                    <h3>${escapeHTML(frequency)} GDP Data</h3>
+                    <h3>${escapeHTML(frequency)} Data</h3>
 
                     <div class="table-container">
+
                         <table>
+
                             <thead>
                                 <tr>
                                     <th>Period</th>
@@ -313,33 +336,37 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 tableHTML += `
                             </tbody>
+
                         </table>
+
                     </div>
                 `;
 
                 frequencyOutput.innerHTML = tableHTML;
             }
 
-            // Show the default frequency
+            // Display the default frequency
             displayFrequency(defaultFrequency);
 
-            // Change the table when another frequency is selected
+            // Respond to frequency selection
             frequencySelect.addEventListener("change", () => {
                 displayFrequency(frequencySelect.value);
             });
 
-            console.log("GDP Current Prices data loaded successfully.");
+            console.log(
+                activePage.indicatorName + " data loaded successfully."
+            );
 
         })
         .catch(error => {
 
-            console.error("Error loading GDP data:", error);
+            console.error("Error loading economic data:", error);
 
             output.innerHTML =
                 "<p>Unable to load economic data. Please try again.</p>";
         });
 
-    // Escape CSV text before displaying it on the webpage
+    // Protect the webpage when displaying CSV text
     function escapeHTML(value) {
 
         return String(value).replace(/[&<>"']/g, character => ({
@@ -352,3 +379,4 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 });
+
