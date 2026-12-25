@@ -83,18 +83,23 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // Identify the indicator page currently being viewed
-    const indicatorPages = [
-        {
-            outputId: "gdp-current-prices-output",
-            indicatorCode: "GDP_CURRENT_PRICES",
-            indicatorName: "GDP (Current Prices)"
-        },
-        {
-            outputId: "real-gdp-output",
-            indicatorCode: "GDP_REAL",
-            indicatorName: "Real GDP"
-        }
-    ];
+   const indicatorPages = [
+    {
+        outputId: "gdp-current-prices-output",
+        indicatorCode: "GDP_CURRENT_PRICES",
+        indicatorName: "GDP (Current Prices)"
+    },
+    {
+        outputId: "real-gdp-output",
+        indicatorCode: "GDP_REAL",
+        indicatorName: "Real GDP"
+    },
+    {
+        outputId: "gdp-growth-output",
+        indicatorCode: "GDP_GROWTH",
+        indicatorName: "GDP Growth"
+    }
+];
 
     const activePage = indicatorPages.find(page =>
         document.getElementById(page.outputId)
