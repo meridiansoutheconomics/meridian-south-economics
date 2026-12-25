@@ -385,9 +385,5 @@ document.addEventListener("DOMContentLoaded", () => {
 
 });
 
-{
-    outputId: "gdp-growth-output",
-    indicatorCode: "GDP_GROWTH",
-    indicatorName: "GDP Growth"
-},
+
 
