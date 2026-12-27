@@ -94,11 +94,16 @@ document.addEventListener("DOMContentLoaded", () => {
         indicatorCode: "GDP_REAL",
         indicatorName: "Real GDP"
     },
-    {
-        outputId: "gdp-growth-output",
-        indicatorCode: "GDP_GROWTH",
-        indicatorName: "GDP Growth"
-    }
+   {
+    outputId: "gdp-growth-output",
+    indicatorCode: "GDP_GROWTH",
+    indicatorName: "GDP Growth"
+},
+{
+    outputId: "real-gdp-growth-output",
+    indicatorCode: "GDP_REAL_GROWTH",
+    indicatorName: "Real GDP Growth"
+}
 ];
 
     const activePage = indicatorPages.find(page =>
