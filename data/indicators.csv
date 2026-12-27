@@ -661,3 +661,21 @@ ZAF,South Africa,GDP_REAL_GROWTH,Real GDP Growth,2022,Annual,2.1948631424498855,
 ZAF,South Africa,GDP_REAL_GROWTH,Real GDP Growth,2023,Annual,0.6040368518063499,%,Stats SA P0441,https://www.statssa.gov.za/?PPN=P0441&page_id=1854,2026-12-27
 ZAF,South Africa,GDP_REAL_GROWTH,Real GDP Growth,2024,Annual,0.4587089653730033,%,Stats SA P0441,https://www.statssa.gov.za/?PPN=P0441&page_id=1854,2026-12-27
 ZAF,South Africa,GDP_REAL_GROWTH,Real GDP Growth,2025,Annual,0.9460950153977589,%,Stats SA P0441,https://www.statssa.gov.za/?PPN=P0441&page_id=1854,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2022-23-Q1,Quarterly,6068650,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2022-23-Q2,Quarterly,6071215,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2022-23-Q3,Quarterly,6856237,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2022-23-Q4,Quarterly,7180899,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2023-24-Q1,Quarterly,6708153,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2023-24-Q2,Quarterly,6758774,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2023-24-Q3,Quarterly,7614058,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2023-24-Q4,Quarterly,7992302,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2024-25-Q1,Quarterly,7403137,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2024-25-Q2,Quarterly,7367750,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2024-25-Q3,Quarterly,8354822,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2024-25-Q4,Quarterly,8672815,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2025-26-Q1,Quarterly,8000192,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2025-26-Q2,Quarterly,7986163,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2025-26-Q3,Quarterly,9083393,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2025-26-Q4,Quarterly,9467047,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2026-27-Q1,Quarterly,8826871,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
+IND,India,GDP_CURRENT_PRICES,GDP (Current Prices),2026-27-Q2,Quarterly,8983745,INR crore,NSO MoSPI,https://esankhyiki.mospi.gov.in/macroindicators?product=nas,2026-12-27
